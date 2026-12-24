@@ -45,4 +45,12 @@ urls={n.text for n in ET.parse(ROOT/"sitemap.xml").findall(".//{http://www.sitem
 assert urls=={"https://cleopatrasball.org/","https://cleopatrasball.org/patronage/"}
 assert "Date.UTC(2027,1,20,21,12)" in texts["index.html"], "Unexpected prologue target"
 assert "Date.UTC(2027,7,2,10,2)" in texts["patronage/index.html"], "Unexpected totality target"
-print("PASS: both pages, local links, metadata, publishing files and countdown targets")
+# Fonts are self-hosted so visitors' IP addresses are not sent to Google Fonts.
+font_css=ROOT/"fonts"/"fonts.css"
+font_files=re.findall(r"url\('([^']+)'\)", font_css.read_text())
+assert font_files and all((font_css.parent/f).is_file() for f in font_files), "fonts/fonts.css points to a missing font file"
+assert re.search(r"^\s*cp -r --parents fonts _site/$", (ROOT/".github/workflows/publish-pages.yml").read_text(), re.M), "publish-pages.yml must publish the fonts folder"
+for path, text in texts.items():
+    assert "fonts.googleapis.com" not in text and "fonts.gstatic.com" not in text, path+": load fonts from fonts/, not Google Fonts"
+    assert "fonts/fonts.css" in text, path+": missing self-hosted fonts stylesheet"
+print("PASS: both pages, local links, metadata, publishing files, self-hosted fonts and countdown targets")
