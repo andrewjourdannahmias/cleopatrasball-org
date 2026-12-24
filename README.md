@@ -2,7 +2,7 @@ The Four Hebs · Cleopatra's Ball
 
 ## What the owner needs to know
 
-The website runs on GitHub Pages. You do not need to run commands to keep it online.
+The live website at https://cleopatrasball.org/ is served through Cloudflare from a copy of this repository. Merging to `main` does not update the live site by itself; the served copy must be updated as well.
 The preview and validation commands are for whoever makes website changes.
 
 - Keep the domain registration renewed and account recovery details current.
@@ -55,7 +55,7 @@ README.md	This file.
 CNAME	The custom domain for GitHub Pages. Do not delete.
 Hosting
 
-The site is served by GitHub Pages from the root of the main branch, with the custom domain cleopatrasball.org. Requests to www.cleopatrasball.org redirect to it. HTTPS uses a Let's Encrypt certificate issued and renewed by GitHub Pages. DNS is managed through Cloudflare. No build step is required.
+Visitors reach the site through Cloudflare, which serves a separate copy of this repository's main branch with the custom domain cleopatrasball.org. Requests to www.cleopatrasball.org redirect to it. HTTPS for visitors is provided by Cloudflare, and DNS is managed through Cloudflare. GitHub Pages also deploys the root of the main branch, but visitors are not served that copy. No build step is required.
 
 A subpage is a folder containing an index.html file. For example, patronage/index.html becomes cleopatrasball.org/patronage/.
 
