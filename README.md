@@ -108,7 +108,7 @@ The following are not owned by the Owner and are used under their own terms:
 Antony and Cleopatra by William Shakespeare is in the public domain, including the lines quoted on the website.
 Ancient Egyptian motifs and deities (Khepri, Horus, Bastet, Anubis and Khonsu), and the ancient Egyptian word ḥb (festival), are in the public domain. The Owner claims rights only in the original drawings and arrangement made for this site.
 Astronomical data: eclipse and moon-phase times are facts drawn from published tables and are not owned by anyone.
-Fonts: Marcellus, Spectral and DM Mono are loaded from Google Fonts and licensed under the SIL Open Font License 1.1. They are not owned by the Owner.
+Fonts: Marcellus, Spectral and DM Mono are self-hosted in `fonts/` (no requests to Google) and licensed under the SIL Open Font License 1.1; license texts are in `fonts/licenses/`. They are not owned by the Owner.
 Names of institutions and places: The Public Theater, Delacorte Theater, Central Park Conservancy, The Metropolitan Museum of Art, The British Museum, Westminster City Council, Historic England, Musée du Louvre, Société des Amis du Louvre, the Théâtre de Verdure du Jardin Shakespeare, the Luxor Museum, the Grand Egyptian Museum, Egypt's Ministry of Tourism and Antiquities, UNESCO, the American Research Center in Egypt, the Egypt Exploration Society and all other organizations named on the site are the names and trademarks of their respective owners. They are used only to identify those organizations and the places proposed for the event.
 No affiliation or endorsement
 
@@ -137,7 +137,7 @@ python3 -m http.server 8000
 ```
 
 Open http://localhost:8000/; stop the preview with Ctrl+C. Also open http://localhost:8000/patronage/.
-An internet connection is needed for externally loaded fonts.
+Fonts are served from `fonts/`, so the preview works offline.
 
 ### Validation and publishing
 
