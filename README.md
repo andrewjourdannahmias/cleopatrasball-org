@@ -85,21 +85,21 @@ Ownership
 
 The domain cleopatrasball.org is registered to and held by Andrew Nahmias, professionally known as Andrew Jourdan (the "Owner").
 
-Except for the third-party material listed below, the following are the property of the Owner:
+The Owner reserves any rights held in the branding and original work listed below. Copyright covers protectable expression. Names and short phrases are listed only as brand identifiers.
 
 the names The Four Hebs, Cleopatra's Ball, The Eclipse Expedition and The Black Moon, as used for this event, and the use of the word "Heb" as the name of each season of the event;
-the event concept, including its seasonal structure, its route following the obelisks from New York, London and Paris back to Luxor and Giza, its prologue on the night of the February 2027 lunar eclipse, its patron expedition for the August 2027 solar eclipse, and its pairing of each season with a performance, a light show and a gala;
-the design, layout, text, code, color scheme and organization of the website and patronage page;
+the original descriptions and illustrations of the event seasons and expedition. The event format, travel route and astronomical events themselves are excluded from this copyright claim.
+the original site text, code and creative arrangement of visual elements;
 the original illustrations drawn for the site, including the scarab, falcon, Egyptian Mau, jackal, Nile perch and Khonsu moon figures, the obelisk, the eclipse, the route map, the Nile map and the pyramid illustration.
 Trademarks
 
-The Four Hebs™ and Cleopatra's Ball™ are unregistered trademarks claimed by the Owner. Neither has been registered with the United States Patent and Trademark Office or any other trademark office.
+The Four Hebs™ and Cleopatra's Ball™ are unregistered trademarks claimed by the Owner. No trademark registration is asserted.
 
 Copyright
 
 © 2026 Andrew Nahmias (Andrew Jourdan). All rights reserved.
 
-No license is granted to copy, modify, distribute, publicly display or create derivative works from any part of this website or repository, in whole or in part, without the Owner's prior written permission. Viewing this repository on GitHub does not grant any such license. Requests for permission may be sent to inquiry@cleopatrasball.org.
+The [rights notice](LICENSE) permits ordinary website use and preserves rights under applicable law, GitHub’s terms, third-party licenses and existing agreements. For other uses of protected material, obtain written permission. Requests for permission may be sent to inquiry@cleopatrasball.org.
 
 Third-party material
 
@@ -122,7 +122,7 @@ Dates and details
 
 All dates, venues, programs, itineraries and beneficiaries described on the website are proposed and subject to change or cancellation.
 
-This is intellectual property and is protected by intellectual property rights.
+
 
 
 ## For developers
@@ -149,3 +149,7 @@ Run `python3 scripts/check_site.py` before submitting changes. GitHub Actions ru
 Repository settings: protect main with pull requests, block force pushes and deletion, and require the Site checks job after its first successful run. For a sole maintainer, do not require another person's approval. Enable automatic deletion of merged branches. Use the root domain as the repository homepage.
 
 Launch verification: confirm Pages publishes main from the root; enforce HTTPS; verify root and www redirect behavior and Cloudflare DNS; verify inquiry mailbox delivery with a real inbound test. A mailto link does not prove mailbox delivery.
+
+## Protecting unpublished work
+
+Keep unpublished plans, pricing, partner negotiations and other confidential details out of website files, commit history, issues and pull requests. Use access-controlled storage and agree on confidentiality terms before sharing sensitive details. A copyright notice does not make public information confidential.
