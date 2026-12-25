@@ -83,7 +83,7 @@ Eclipse viewing guidance on the website is general information. Looking at the u
 
 Ownership
 
-The domain cleopatrasball.org is registered to and held by Andrew Nahmias, professionally known as Andrew Jourdan (the "Owner").
+The domain cleopatrasball.org is registered to and held by Andrew Jourdan Nahmias (the "Owner").
 
 The Owner reserves any rights held in the branding and original work listed below. Copyright covers protectable expression. Names and short phrases are listed only as brand identifiers.
 
@@ -97,7 +97,7 @@ The Four Hebs™ and Cleopatra's Ball™ are unregistered trademarks claimed by 
 
 Copyright
 
-© 2026 Andrew Nahmias (Andrew Jourdan). All rights reserved.
+© 2026 Andrew Jourdan Nahmias. All rights reserved.
 
 The [rights notice](LICENSE) permits ordinary website use and preserves rights under applicable law, GitHub’s terms, third-party licenses and existing agreements. For other uses of protected material, obtain written permission. Requests for permission may be sent to inquiry@cleopatrasball.org.
 
